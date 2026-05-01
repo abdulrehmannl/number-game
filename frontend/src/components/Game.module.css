@@ -1,0 +1,119 @@
+.container {
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 40px;
+    background: #1e293b;
+    border-radius: 16px;
+    border: 1px solid #334155;
+    text-align: center;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #f1f5f9;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 32px;
+    font-size: 1rem;
+}
+
+.nameSection, .gameSection, .winSection {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+}
+
+.inputRow {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+.input {
+    flex: 1;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: #f1f5f9;
+    font-size: 1rem;
+    outline: none;
+    width: 100%;
+}
+
+.input:focus {
+    border-color: #6366f1;
+}
+
+.button {
+    padding: 12px 24px;
+    background: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.button:hover {
+    background: #4f46e5;
+}
+
+.button:disabled {
+    background: #475569;
+    cursor: not-allowed;
+}
+
+.hint {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #f59e0b;
+    padding: 12px;
+    background: #1a1a2e;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.attempts {
+    font-size: 1rem;
+    color: #94a3b8;
+}
+
+.attempts span {
+    color: #6366f1;
+    font-weight: 700;
+}
+
+.playerName {
+    font-size: 1rem;
+    color: #94a3b8;
+}
+
+.playerName span {
+    color: #f1f5f9;
+    font-weight: 600;
+}
+
+.winMessage {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #22c55e;
+    padding: 16px;
+    background: #052e16;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.message {
+    margin-top: 16px;
+    color: #f87171;
+    font-size: 0.95rem;
+}
